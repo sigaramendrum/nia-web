@@ -235,8 +235,8 @@ p { margin: 1rem 0; }
 .nia-form-notice { font-size: 1.6rem; line-height: 1.4; font-weight: 600; color: var(--violet); margin: 1rem 0; }
 .nia-form-notice a { color: inherit; }
 @media (max-width: 767px) { .nia-form-notice { font-size: 1.3rem; } }
-.sqs-block-form .sqs-block-content { min-height: 670px; } /* height of the live form, so the page keeps its shape */
-@media (max-width: 767px) { .sqs-block-form .sqs-block-content { min-height: 638px; } }
+.sqs-block-form .sqs-block-content { min-height: 0; } /* height of the live form, so the page keeps its shape */
+
 
 /* ---------------------------------------------------------------- header */
 .nia-header { position: absolute; top: 0; left: 0; right: 0; z-index: 50; background: var(--header-bg); color: var(--navy); }
@@ -369,9 +369,3 @@ p { margin: 1rem 0; }
 /* Legal-name line: links the public name to the legal entity for donors, payment platforms and Meta verification (Arun, 2026-12-02). */
 .nia-legal { max-width: 900px; margin: 0 auto; padding: 0 6vw 28px; text-align: center; font-size: 13px; line-height: 1.5; color: var(--navy); opacity: .8; }
 
-/* Google Form embed on Contact (replaces the Squarespace form) */
-#block-yui_3_17_2_1_1659440862485_2966882 .form-wrapper { grid-template-columns: minmax(0, 1fr); }
-.nia-form-embed { display: block; width: 100%; max-width: 100%; height: 620px; border: 0; background: #fff; border-radius: 4px; }
-.nia-form-alt { font-size: 1.3rem; margin: .6rem 0 0; }
-.nia-form-alt a { color: inherit; text-decoration: underline; }
-@media (max-width: 767px) { .nia-form-embed { height: 580px; } .nia-form-alt { font-size: 1.2rem; } }
